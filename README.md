@@ -1,16 +1,13 @@
-## Hi there 👋
+# 7 Brew Coffee Menu & Information
 
-<!--
-**ayansaeedfm88-wq/ayansaeedfm88-wq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Independent resource for 7 Brew Coffee fans across the US.
 
-Here are some ideas to get you started:
+🔗 [Visit briw7coffeemenu.com](https://briw7coffeemenu.com)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Guides
+- [7 Brew Full Menu](https://briw7coffeemenu.com/menu)
+- [7 Brew March Madness 2026](https://briw7coffeemenu.com/7-brew-march-madness)
+- [7 Brew Nutritional Information](https://briw7coffeemenu.com/7-brew-nutritional-information)
+- [7 Brew Locations](https://briw7coffeemenu.com/7-brew-locations)
+- [7 Brew Rewards Guide](https://briw7coffeemenu.com/brew-rewards)
+- [7 Brew Secret Menu](https://briw7coffeemenu.com/7-brew-secret-menu)
